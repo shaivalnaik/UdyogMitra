@@ -1,0 +1,240 @@
+[
+  {
+    "question": "What is MAITRI?",
+    "expected_url": "facilitation-cell-maitri",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/investor_handbook.pdf",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industry-trade-and-investment-facilitation-cell-maitri",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industry-trade-and-investment-facilitation-cell-maitri",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industry-trade-and-investment-facilitation-cell-maitri"
+    ],
+    "rank": 2,
+    "answer": "MAITRI is the Maharashtra Industry, Trade and Investment Facilitation Cell, the Government of Maharashtra’s single-window investment facilitation agency."
+  },
+  {
+    "question": "When was the Maharashtra Centre for Entrepreneurship Development established?",
+    "expected_url": "entrepreneurship-development-mced",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-centre-entrepreneurship-development-mced",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/en/regional-offices/maharashtra-small-scale-industries-development-corporation-mssidc",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industrial-development-corporation-midc"
+    ],
+    "rank": 1,
+    "answer": "1988"
+  },
+  {
+    "question": "Under which Act was MIDC established?",
+    "expected_url": "development-corporation-midc",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industrial-development-corporation-midc",
+      "https://industry.maharashtra.gov.in/en/regional-offices/maharashtra-small-scale-industries-development-corporation-mssidc",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf"
+    ],
+    "rank": 1,
+    "answer": "Under the MIDC Act of 1961."
+  },
+  {
+    "question": "When was MSSIDC established?",
+    "expected_url": "development-corporation-mssidc",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/regional-offices/maharashtra-small-scale-industries-development-corporation-mssidc",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industrial-development-corporation-midc",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf"
+    ],
+    "rank": 1,
+    "answer": "1962"
+  },
+  {
+    "question": "What kind of body is the Maharashtra State Khadi and Village Industries Board?",
+    "expected_url": "village-industries-board-mskvib",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-state-khadi-village-industries-board-mskvib",
+      "https://industry.maharashtra.gov.in/en/about-us/about-department",
+      "https://industry.maharashtra.gov.in/en/regional-offices/maharashtra-small-scale-industries-development-corporation-mssidc",
+      "https://industry.maharashtra.gov.in/sites/default/files/2026-01/information-on-17-points-under-section-4-1-b-of-the-rti-act.pdf"
+    ],
+    "rank": 1,
+    "answer": "Autonomous body."
+  },
+  {
+    "question": "Why was SICOM created?",
+    "expected_url": "corporation-maharashtra-sicom",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/state-industrial-and-investment-corporation-maharashtra-sicom",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf"
+    ],
+    "rank": 1,
+    "answer": "To catalyze industrialization in backward regions."
+  },
+  {
+    "question": "What is the mandate of Maharashtra Industrial Township Limited?",
+    "expected_url": "industrial-township-limiteds",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industrial-township-limiteds",
+      "https://industry.maharashtra.gov.in/sites/default/files/2026-01/information-on-17-points-under-section-4-1-b-of-the-rti-act.pdf",
+      "https://industry.maharashtra.gov.in/en/about-us/about-department",
+      "https://industry.maharashtra.gov.in/en/allied-offices/maharashtra-industrial-development-corporation-midc"
+    ],
+    "rank": 1,
+    "answer": "MITL’s mandate is to undertake the development of all industrial nodes coming under the Delhi Mumbai Industrial Corridor (DMIC) and NICDC Programme in Maharashtra."
+  },
+  {
+    "question": "What is the role of the Directorate of Industries?",
+    "expected_url": "directorate-industries",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/allied-offices/directorate-industries",
+      "https://industry.maharashtra.gov.in/en/about-us/functions-department",
+      "https://industry.maharashtra.gov.in/en/about-us/about-department",
+      "https://industry.maharashtra.gov.in/sites/default/files/2026-01/information-on-17-points-under-section-4-1-b-of-the-rti-act.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Directorate of Industries’ role is to implement policies and schemes to drive industrial growth across the State."
+  },
+  {
+    "question": "By which year does Maharashtra aim to become a US$1 trillion economy?",
+    "expected_url": "about-us/objective",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/en/about-us/objective",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/en/about-us/mission",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/district-investment-summit-2024.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Vision ‘Maharashtra - a global investment, manufacturing and technology hub, promoting sustainable development’ aims to become a US$1 trillion economy by 2025."
+  },
+  {
+    "question": "What is the purpose of the MAITRI Act 2023?",
+    "expected_url": "maitri-act-2023",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-12/maitri-act-2023_english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-12/maitri-act-2023_english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/investor_handbook.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-12/maitri-act-2023_english.pdf"
+    ],
+    "rank": 1,
+    "answer": "To streamline processes for establishing and operating businesses in Maharashtra, facilitating investment, and ensuring Ease of Doing Business."
+  },
+  {
+    "question": "What does the Maharashtra Right to Public Services Act, 2015 provide for?",
+    "expected_url": "rts-act-english",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/rts-act-english_1.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/rts-act-english_1.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-12/rts_rules_gazette-english_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/rts-act-english_1.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Maharashtra Right to Public Services Act, 2015 provides for the delivery of transparent, efficient, and timely public services to eligible persons in the State of Maharashtra."
+  },
+  {
+    "question": "Which services are notified by the Directorate of Industries under RTS?",
+    "expected_url": "rts-services",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/rts-services_0.pdf",
+      "https://industry.maharashtra.gov.in/en/about-us/functions-department",
+      "https://industry.maharashtra.gov.in/en/RTS/rts-services-industry",
+      "https://industry.maharashtra.gov.in/sites/default/files/2026-01/information-on-17-points-under-section-4-1-b-of-the-rti-act.pdf"
+    ],
+    "rank": 1,
+    "answer": "Services notified by the Directorate of Industries include:\n\n*   Registration certificates to private information technology/information technology enabled service park.\n*   Registration certificates to private biotechnology parks.\n*   Registration certificate to private biotechnology assisted service park.\n*   Stamp duty exemption under the Package Scheme of Incentives 2019.\n*   Eligibility Certificate under Package Scheme of Incentives 2019.\n*   Registration certificate to private information technology/information technology enabled service units.\n*   Registration certificate to private bio technology (BT) parks and units."
+  },
+  {
+    "question": "What incentives are given to logistics park developers?",
+    "expected_url": "logistics",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/doc-20250708-wa0003-english_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/doc-20250708-wa0003-english_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-logistics-policy-2024-english_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/doc-20250708-wa0003-english_0.pdf"
+    ],
+    "rank": 3,
+    "answer": "The following incentives are given to logistics park developers:\n\n*   100% road tax exemption for purchase of at least 50 Hybrid or Plug-in-Electric or Electric Cargo Vehicles of minimum load capacity of at least 1MT per vehicle.\n*   Special Capital Incentives: S N Classification of Logistics Infrastructur e Project/ Park Minimum Area (Acres) Minimum Investment in FCI (Rs. In Crores) Capital Subsid y (%) Maximum Cap of Assistance (Rs. In Crores) No of parks to be promoted Developm ent Period Small Logistics Park 20% First 50 (Max 2 in"
+  },
+  {
+    "question": "What are the objectives of the Maharashtra Export Promotion Policy 2023?",
+    "expected_url": "export-policy-2023",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-export-policy-2023_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-export-policy-2023_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-export-policy-2023_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-export-policy-2023_0.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Export Policy 2023 aims to double exports from Maharashtra to reach US $150 billion by FY 2027-28."
+  },
+  {
+    "question": "How does an exporter deal with the Directorate General of Foreign Trade?",
+    "expected_url": "exportsguidebook",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/export-policy-2023-gr-english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Directorate General of Foreign Trade (DGFT) primarily facilitates and promotes foreign trade through regulation. It focuses on formulating and implementing the Foreign Trade Policy, conducting research and analysis, licensing of imports and exports, regulating exports and imports, and serving as an advisory role to the government."
+  },
+  {
+    "question": "What are the targets of the Maharashtra Industrial Policy 2019?",
+    "expected_url": "new-industrial-policy-2019-english",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/en/about-us/objective",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-new-industrial-policy-2019-english.pdf"
+    ],
+    "rank": 1,
+    "answer": "Here are the targets of the Maharashtra Industrial Policy 2019, based on the provided text:\n\n*   **Manufacturing Sector Growth Rate:** 12% to 13% by 2023-24\n*   **Investments:** INR 10 lakh crore by 2023-24\n*   **Employment Generation:** 40 lakh people by 2023-24\n*   **Economic Contribution:** To become a US$1 trillion economy by 2030."
+  },
+  {
+    "question": "What is the Package Scheme of Incentives 2019?",
+    "expected_url": "psi-2019",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/20190916-psi-2019.pdf"
+    ],
+    "rank": 1,
+    "answer": "The Package Scheme of Incentives-2019, as amended by the Government, contains details of eligibility criteria, quantum of incentives, and monitoring mechanism for administering the incentives during the period from 1st April, 2019 to 31 March, 2024 or till the new Package Scheme of Incentives comes into force."
+  },
+  {
+    "question": "What is the One District One Product initiative?",
+    "expected_url": "odop",
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/odop-coffee-table-booklet.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/odop-coffee-table-booklet.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/odop-coffee-table-booklet.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/odop-booklet.pdf"
+    ],
+    "rank": 1,
+    "answer": "One District One Product (ODOP) is a program designed to boost the state’s economy and empower its local communities. It aims to promote entrepreneurship, generate employment, and strengthen local economies by recognizing and harnessing the untapped potential of each district."
+  },
+  {
+    "question": "Who won the 2023 Cricket World Cup?",
+    "expected_url": null,
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/udyojak-magzine-february-2024.pdf",
+      "https://industry.maharashtra.gov.in/en/services/policies",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/maharashtra-export-policy-2023_0.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/8-udyojak-colour-magazine-august-2024.pdf"
+    ],
+    "answer": "I could not find that in the documents."
+  },
+  {
+    "question": "What is the fee for renewing an Indian passport?",
+    "expected_url": null,
+    "retrieved": [
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf",
+      "https://industry.maharashtra.gov.in/sites/default/files/2025-09/exportsguidebookformaharashtra.pdf"
+    ],
+    "answer": "12,980"
+  }
+]

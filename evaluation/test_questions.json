@@ -1,0 +1,22 @@
+[
+{"question":"What is MAITRI?","expected_url":"facilitation-cell-maitri"},
+{"question":"When was the Maharashtra Centre for Entrepreneurship Development established?","expected_url":"entrepreneurship-development-mced"},
+{"question":"Under which Act was MIDC established?","expected_url":"development-corporation-midc"},
+{"question":"When was MSSIDC established?","expected_url":"development-corporation-mssidc"},
+{"question":"What kind of body is the Maharashtra State Khadi and Village Industries Board?","expected_url":"village-industries-board-mskvib"},
+{"question":"Why was SICOM created?","expected_url":"corporation-maharashtra-sicom"},
+{"question":"What is the mandate of Maharashtra Industrial Township Limited?","expected_url":"industrial-township-limiteds"},
+{"question":"What is the role of the Directorate of Industries?","expected_url":"directorate-industries"},
+{"question":"By which year does Maharashtra aim to become a US$1 trillion economy?","expected_url":"about-us/objective"},
+{"question":"What is the purpose of the MAITRI Act 2023?","expected_url":"maitri-act-2023"},
+{"question":"What does the Maharashtra Right to Public Services Act, 2015 provide for?","expected_url":"rts-act-english"},
+{"question":"Which services are notified by the Directorate of Industries under RTS?","expected_url":"rts-services"},
+{"question":"What incentives are given to logistics park developers?","expected_url":"logistics"},
+{"question":"What are the objectives of the Maharashtra Export Promotion Policy 2023?","expected_url":"export-policy-2023"},
+{"question":"How does an exporter deal with the Directorate General of Foreign Trade?","expected_url":"exportsguidebook"},
+{"question":"What are the targets of the Maharashtra Industrial Policy 2019?","expected_url":"new-industrial-policy-2019-english"},
+{"question":"What is the Package Scheme of Incentives 2019?","expected_url":"psi-2019"},
+{"question":"What is the One District One Product initiative?","expected_url":"odop"},
+{"question":"Who won the 2023 Cricket World Cup?","expected_url":null},
+{"question":"What is the fee for renewing an Indian passport?","expected_url":null}
+]
